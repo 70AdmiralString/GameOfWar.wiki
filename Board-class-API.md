@@ -15,4 +15,4 @@ Here is a list of methods of the _board_ class that are needed in the web interf
 
 
 ## Debug
-- __str__() should return a (very simple) ASCII representation of the board status
+- \_\__str_\_\_() should return a (very simple) ASCII representation of the board status
