@@ -29,17 +29,18 @@ If a project you are working on gets too big, you might want to split it into sm
 - Look on https://www.python.org/dev/peps/pep-0008/#indentation how to wrap long lines of code.
 - Capitalize class names.
 - Use UPPER_CASE_WITH_UNDERSCORES for constants.
-- Use mixedCase for class methods and arguments.
+- Use lower_case_with_underscores for variables, functions, class methods and arguments.
 - Use an underscore at the beginning for private methods (and attributes), that is for methods that should not be accessed from the outside.
 - BE CONSISTENT!
 
 ### Safety and robustness
 - Always wrap arguments that have to be accessed from the outside with a _get_ method to obtain the value of the argument and (if necessary) a _set_ method to set the value.
-- Try to avoid using Javascript as much as possible: this project is mainly a Python3 project.
+- Try to avoid using JavaScript as much as possible: this project is mainly a Python3 project.
 
 ## HTML/CSS
 - Stick to the w3c guidelines http://w3.org and validate (https://validator.w3.org/) every page.
 - Indent with two spaces every level.
 - Use lowecase-with-dashes for classes and ids.
 - Separate static files and libraries (brython, bootstrap,  etc.) from the html pages. This is a good practice in general, but will be useful in particular when we will have to develop the server side of the application.
+- Try to avoid using JavaScript as much as possible: this project is mainly a Python3 project.
 - BE CONSISTENT!
