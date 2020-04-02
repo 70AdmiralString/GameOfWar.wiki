@@ -13,6 +13,8 @@ Here is a list of methods of the _board_ class that are needed in the web interf
 
    There may be several occupants in a tile.  They are held in a list.  Otherwise, implementing this is simple, but with the modification that I can either list the type (as in type(piece)) or a short string representing the class ('I' for infantry, for example).  The name of each player is also a string.
 The result will be a list of occupants, with each entry having the information desired.
+
+  Since teams will be displayed by piece colors, it makes less sense to return a Boolian for team than a string. Or are you saying white is inherently True and black inherently False? Also, in the future we may want to implement more than 2 teams.
 ---
 - [ ] _getTileMoves_(p): this method should return the moves that are allowed for the occupant of tile p (which will be passed as a tuple (x,y)); returns: none if no move is allowed or if the tile has no occupant, a list of the tiles the occupant can move to (as coordinates (x,y))
 
