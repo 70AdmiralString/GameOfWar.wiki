@@ -24,7 +24,7 @@ The result will be a list of occupants, with each entry having the information d
 
 This is already implemented, as:
 
-    def move_iece(self, game_piece, new_location, impassable_squares)
+    def move_piece(self, game_piece, new_location, impassable_squares)
 
 It also rechecks that the move is valid when attempting to carry it out.
 
