@@ -1,4 +1,3 @@
-# _Board_ class API
 **(i.e. a first sketch of the methods of the board class we need for the web interface and the server communication)**
 
 ## Web interface methods
