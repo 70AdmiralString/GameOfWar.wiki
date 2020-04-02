@@ -13,5 +13,6 @@ Here is a list of methods of the _board_ class that are needed in the web interf
 
 - _moveTileOccupant_(start, end): this method moves the occupant of position _start_ (if any) to the new position _end_ (if allowed); returns: _False_ if there is no occupant in position _start_ or if the move is not allowed, _True_ if the move is accomplished
 
-## Server communication
-TODO later on
+
+## Debug
+- __str__() should return a (very simple) ASCII representation of the board status
