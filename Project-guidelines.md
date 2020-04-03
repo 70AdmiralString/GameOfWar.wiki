@@ -32,6 +32,7 @@ If a project you are working on gets too big, you might want to split it into sm
 - Use lower_case_with_underscores for variables, functions, class methods and arguments.
 - Use an underscore at the beginning for private methods (and attributes), that is for methods that should not be accessed from the outside.
 - BE CONSISTENT!
+- **Comment everything you write**: all classes and methods should be preceded by a comment in the format `""" comment """` that explains what the class is and what are the parameters you are passing when creating an instance of it; same for every method: explain what the method does, what are the parameters and what the method returns. You can also use inline comments like `# comment` to comment a piece of code inside a method that needs better explanation.
 
 ### Safety and robustness
 - Always wrap arguments that have to be accessed from the outside with a _get_ method to obtain the value of the argument and (if necessary) a _set_ method to set the value.
